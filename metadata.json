@@ -1,0 +1,5 @@
+{
+  "name": "GitGuardian AI",
+  "description": "An automated GitHub PR reviewer that analyzes code, scores quality, and posts inline comments directly to Pull Requests.",
+  "requestFramePermissions": []
+}
